@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+# Created by https://www.toptal.com/developers/gitignore/api/npm
+# Edit at https://www.toptal.com/developers/gitignore?templates=npm
+
+#!! ERROR: npm is undefined. Use list command to see defined gitignore types !!#
+
+# End of https://www.toptal.com/developers/gitignore/api/npm
